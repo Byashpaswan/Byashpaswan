@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-💼 Full Stack Developer with **3 years of experience** building scalable, secure, and production-ready web applications.
+💼 Full Stack Developer with more than **3 years of experience** building scalable, secure, and production-ready web applications.
 
 🔹 Strong in Backend Architecture (Node.js, Express)  
 🔹 Experienced in Frontend Development (Angular / React)  
